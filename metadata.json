@@ -1,0 +1,6 @@
+{
+  "name": "Amalgam Market & Delta Financial Engine",
+  "description": "Motor cuantitativo de geometría celeste, clasificación de regímenes de mercado (V, I, D) y firmas canónicas Δ bajo el formalismo del Manual Δ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
